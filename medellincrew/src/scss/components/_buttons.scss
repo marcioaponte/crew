@@ -1,0 +1,135 @@
+.c-btn {
+  position: relative;
+  text-decoration: none;
+  color: inherit;
+  font-family: $montserrat;
+  font-size: 1.8rem;
+  text-align: center;
+  font-weight: 700;
+  padding: 1.4rem 2.8rem;
+  cursor: pointer;
+  overflow: hidden;
+  display: inline-block;
+
+  &::before,
+  &::after {
+    content: "";
+    display: block;
+    width: calc(100% + 6.4rem);
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    transform: translateX(calc(-100% - 3.2rem)) skew(45deg);
+    transition: all ease 0.25s;
+    z-index: 1;
+  }
+
+  a,
+  span {
+    color: inherit;
+    position: relative;
+    z-index: 2;
+  }
+
+  &:hover {
+    &::before {
+      transform: translateX(calc(-3.2rem)) skew(45deg);
+    }
+    &::after {
+      transition-delay: 0.05s;
+      transform: translateX(calc(-3.2rem)) skew(45deg);
+    }
+  }
+
+  &--primary {
+    background-color: color(magenta);
+    color: color(white);
+
+    &::before {
+      background-color: color(white);
+    }
+
+    &::after {
+      background-color: color(orange);
+    }
+  }
+
+  &--secondary {
+    background-color: color(navydark);
+    color: color(white);
+
+    &::before {
+      background-color: color(white);
+    }
+
+    &::after {
+      background-color: color(magenta);
+    }
+  }
+
+  &--white {
+    background-color: color(white);
+    color: color(black);
+    transition: all ease 0.25s;
+
+    &:hover {
+      color: color(white);
+    }
+
+    &::before {
+      background-color: color(orange);
+    }
+
+    &::after {
+      background-color: color(navydark);
+    }
+  }
+
+  &--outline {
+    background-color: transparent;
+    border: solid 0.1rem color(white);
+    color: color(white);
+    transition: all ease 0.25s;
+
+    &:hover {
+      color: color(navydark);
+    }
+
+    &::before {
+      background-color: color(grey);
+    }
+
+    &::after {
+      background-color: color(white);
+    }
+  }
+
+  &--whatsapp {
+    background-color: color(green);
+    color: color(black);
+    transition: all ease 0.25s;
+    
+    a,
+    span {
+      margin-left: 0.8rem;
+    }
+    
+    .c-icon {
+      position: relative;
+      z-index: 2;
+    }
+
+    &:hover {
+      color: color(white);
+    }
+
+    &::before {
+      background-color: color(white);
+    }
+
+    &::after {
+      background-color: color(greendark);
+    }
+  }
+}

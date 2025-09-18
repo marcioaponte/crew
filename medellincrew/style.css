@@ -1,0 +1,35 @@
+/*
+Theme Name: Medellin Crew
+Author: Marcio Aponte
+Author URI: https://marcioaponte.com/
+Description: The custom-built theme for The Vim Life blends sleek, modern design with a focus on simplicity and elegance. Tailored to enhance user experience, the theme features intuitive navigation, responsive layouts, and seamless integration of visual elements, making it easy for visitors to engage with the content. With its clean, minimalist aesthetic and user-friendly functionality, the theme reflects The Vim Life's commitment to providing a thoughtful and dynamic digital experience.
+Requires at least: 6.0
+Tested up to: 6.7
+Requires PHP: 5.6
+Version: 1
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
+Text Domain: vimtheme
+Tags: portfolio
+*/
+
+.c-form.c-form--width {
+    flex: auto;
+    width: 55%;
+}
+
+@media (max-width: 720px) {
+    .c-sform__image {
+        width: 100%;
+        margin: 0 0 2.4rem;
+    }
+    
+    .c-sform__image img {
+        position: relative;
+    }
+
+   .c-form.c-form--width {
+        flex: auto;
+        width: 100%;
+    } 
+}

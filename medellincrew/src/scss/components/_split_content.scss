@@ -1,0 +1,29 @@
+.c-sc {
+  position: relative;
+  display: block;
+  margin: 10rem 0;
+
+  &__wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.6rem;
+    align-items: center;
+    align-content: center;
+
+    @include max(980px) {
+      display: block;
+    }
+
+    &--reverse {
+      flex-direction: row-reverse;
+    }
+  }
+
+  &__column {
+    flex: 1;
+
+    @include max(980px) {
+      margin-bottom: 2.4rem;
+    }
+  }
+}

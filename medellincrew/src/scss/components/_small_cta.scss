@@ -1,0 +1,37 @@
+.c-scta {
+  display: block;
+  position: relative;
+  margin: 6rem 0 10rem;
+  color: color(orange);
+
+  &__flag {
+    display: block;
+    position: absolute;
+    top: 0;
+    left: 9.6rem;
+    width: 24rem;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  &__wrapper {
+    box-shadow: 0rem 1.8rem 2.5rem #0025444a;
+    text-align: center;
+    background-color: color(navydark);
+    padding: 6.5rem;
+    position: relative;
+  }
+
+  &__content {
+    position: relative;
+    z-index: 2;
+  }
+
+  &__title {
+    font-family: $playfair;
+    font-size: 5rem;
+    line-height: 1;
+    font-weight: 900;
+    margin-bottom: 3rem;
+  }
+}

@@ -1,0 +1,53 @@
+.c-guarant {
+  display: block;
+  position: relative;
+  margin: 10rem 0 0;
+  padding-bottom: 8rem;
+  border-bottom: solid 0.1rem #d1d7db;
+
+  &__wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 3.8rem;
+  }
+
+  &__col1 {
+    flex: 1;
+
+    @include max(680px) {
+      flex: auto;
+      width: 100%;
+      order: 1;
+    }
+  }
+
+  &__col3 {
+    flex: 2;
+
+    @include max(680px) {
+      flex: auto;
+      width: 100%;
+      order: 2;
+    }
+  }
+
+  &__title {
+    @extend %c-heading;
+    @extend %c-heading--l2;
+    font-family: $playfair;
+    margin-bottom: 6rem;
+  }
+
+  &__text {
+    font-size: 1.8rem;
+    line-height: 1.55;
+  }
+
+  &__img {
+    width: 100%;
+    height: auto;
+    display: block;
+    max-width: 30rem;
+    margin: auto;
+  }
+}

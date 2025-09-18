@@ -1,0 +1,138 @@
+.c-fcard {
+  position: relative;
+  display: block;
+  margin: 10rem 0;
+
+  &__wrapper {
+    display: flex;
+    flex-wrap: wrap;
+  }
+
+  &__content {
+    flex: 1;
+  }
+
+  &__icon {
+    width: 4.2rem;
+    height: 4.2rem;
+    position: relative;
+    display: block;
+
+    img {
+      width: 100%;
+      height: 100%;
+      display: block;
+      object-fit: contain;
+      margin-bottom: 1.2rem;
+    }
+  }
+
+  &__title {
+    font-size: 3.2rem;
+    line-height: 1.25;
+    font-weight: 600;
+    font-family: $playfair;
+    margin-bottom: 2.4rem;
+  }
+
+  &__desc {
+    font-size: 1.6rem;
+    line-height: 1.75;
+  }
+
+  &__data {
+    width: 66.6%;
+    height: 37rem;
+    display: flex;
+    position: relative;
+    flex-wrap: wrap;
+    box-shadow: 0px 7rem 3rem -4rem rgba(0,0,0,0.25);
+
+    @include max(980px) {
+      width: 100%;
+    }
+  }
+
+  &__swiper {
+    display: block;
+    width: 50%;
+
+    @include max(680px) {
+      width: 100%;
+    }
+
+    .swiper {
+      width: 100%;
+      height: 100%;
+    }
+
+    .swiper-slide {
+      text-align: center;
+      font-size: 18px;
+      background: #444;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .swiper-slide img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  }
+
+  &__info {
+    flex: 1;
+    padding: 4rem 2.4rem 12.4rem;
+    position: relative;
+    background-color: color(white);
+    border: solid 0.1rem color(greylight);
+
+    @include max(680px) {
+      flex: auto;
+      width: 100%;
+    }
+
+    &title {
+      @extend %c-heading;
+      @extend %c-heading--l4;
+      margin-bottom: 1.6rem;
+    }
+
+    &desc {
+      font-size: 1.6rem;
+      margin-bottom: 1.6rem;
+      line-height: 1.5;
+    }
+  }
+
+  &__cta {
+    position: absolute;
+    bottom: 4rem;
+    left: 2.4rem;
+    width: calc(100% - 4.8rem);
+  }
+
+  &__footer {
+    height: 10rem;
+    width: 100%;
+    position: relative;
+    background-color: color(orange);
+    z-index: -1;
+
+    &::after {
+      content: "";
+      display: block;
+      width: 100%;
+      height: 8rem;
+      background-color: color(orange);
+      position: absolute;
+      top: 0;
+      left: 0;
+      transform: translateY(calc(-100% + 0.1rem));
+      z-index: -1;
+    }
+  }
+}

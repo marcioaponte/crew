@@ -1,0 +1,135 @@
+.c-scontact {
+  display: block;
+  position: relative;
+  margin: 10rem 0 6rem;
+  padding: 5rem 0 0;
+
+  &::after {
+    content: "";
+    display: block;
+    width: 50%;
+    height: 100%;
+    position: absolute;
+    left: 0;
+    top: 0;
+    background-color: color(navydark);
+    z-index: -1;
+
+    @include max(980px) {
+      width: 100%;
+      height: 25%;
+    }
+  }
+
+  &__wrapper {
+    display: flex;
+    width: 100%;
+    max-width: $iota-objs-container-size-default;
+    margin: auto;
+
+    @include max(980px) {
+      display: block;
+    }
+  }
+
+  &__col {
+    width: 50%;
+
+    @include max(980px) {
+      width: 100%;
+    }
+  }
+
+  &__content {
+    background-color: color(navydark);
+    width: 100%;
+    height: 100%;
+    color: color(white);
+
+    @include max(980px) {
+      padding: 4rem;
+    }
+  }
+
+  &__title {
+    @extend %c-heading;
+    @extend %c-heading--l2;
+    margin-bottom: 3.8rem;
+    position: relative;
+
+    b,
+    strong {
+      color: color(orange);
+    }
+  }
+
+  &__subtext {
+    font-size: 1.8rem;
+    letter-spacing: 0.36rem;
+    font-weight: 600;
+    width: 100%;
+    padding-top: 2.35rem;
+    margin-bottom: 12rem;
+    position: relative;
+
+    &::before {
+      content: "";
+      display: block;
+      width: 100%;
+      max-width: 44rem;
+      height: 0.1rem;
+      background-color: color(greylight);
+      position: absolute;
+      top: 0;
+      left: 0;
+    }
+  }
+}
+
+// FORM
+form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2.8rem 4rem;
+  margin-left: 4rem;
+
+  @include max(980px) {
+    margin: 4rem;
+  }
+
+  .c-form__col {
+    width: calc(50% - 2rem);
+
+    @include max(680px) {
+      width: 100%;
+    }
+  }
+
+  .c-form__full {
+    width: 100%;
+  }
+
+  input[type="text"],
+  input[type="email"],
+  input[type="tel"],
+  textarea {
+    width: 100%;
+    padding: 1.4rem 1.6rem;
+    border: solid 0.2rem color(navydark);
+  }
+
+  input[type="submit"] {
+    background-color: color(magenta);
+    border: none;
+    cursor: pointer;
+    color: color(white);
+    font-size: 2rem;
+    font-weight: 600;
+    padding: 1.4rem 4rem;
+    transition: all ease 0.25s;
+
+    &:hover {
+      background-color: color(orange);
+    }
+  }
+}

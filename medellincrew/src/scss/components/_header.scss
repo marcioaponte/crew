@@ -1,0 +1,19 @@
+.c-header {
+  display: block;
+  position: relative;
+  background-color: color(navydark);
+  padding: 0 2.4rem;
+
+  &__wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  &__logo {
+    display: block;
+    width: auto;
+    height: auto;
+    max-width: 14rem;
+  }
+}

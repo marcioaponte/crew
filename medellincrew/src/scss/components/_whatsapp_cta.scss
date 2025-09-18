@@ -1,0 +1,47 @@
+.c-wacta {
+  display: block;
+  position: relative;
+  margin: 10rem auto;
+  font-family: $montserrat;
+
+  &__tophat {
+    color: color(magenta);
+    font-size: 1.5rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.3rem;
+    margin-bottom: 1.2rem;
+  }
+
+  &__title {
+    font-family: $playfair;
+    font-size: 5.6rem;
+    font-weight: 900;
+    color: color(navydark);
+    line-height: 1.14;
+
+    b,
+    strong {
+      color: color(orangedark);
+    }
+  }
+
+  &__button {
+    align-items: flex-end;
+
+    @include max(980px) {
+      display: flex;
+      flex-wrap: wrap;
+      margin-top: 3.6rem;
+
+      .o-grid__col {
+        width: 100% !important;
+
+        &:nth-child(1) {
+          order: 2;
+          margin-top: 3.6rem;
+        }
+      }
+    }
+  }
+}

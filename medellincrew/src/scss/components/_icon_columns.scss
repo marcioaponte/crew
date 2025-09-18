@@ -1,0 +1,124 @@
+.c-ishow {
+  display: block;
+  position: relative;
+  margin: 6rem 0 10rem;
+
+  &__wrapper {
+    text-align: center;
+  }
+
+  &__title {
+    @extend %c-heading;
+    @extend %c-heading--l3;
+    font-family: $playfair;
+    font-weight: 600;
+  }
+
+  &__icons {
+    display: flex;
+    width: 100%;
+    position: relative;
+    justify-content: space-around;
+    margin: 4rem 0;
+
+    @include max(720px) {
+      display: block;
+    }
+  }
+
+  &__item {
+    text-align: center;
+
+    @include max(720px) {
+      background-color: color(white);
+      margin-bottom: 3.2rem;
+      padding: 1.2rem;
+    }
+  }
+
+  &__icon {
+    position: relative;
+    display: block;
+    width: 16rem;
+    height: 16rem;
+    border-radius: 50%;
+    background-color: color(white);
+    box-shadow: 0.3rem 0.3rem 2rem rgba(color(black), 0.2);
+    overflow: hidden;
+
+    @include max(720px) {
+      margin: auto;
+    }
+
+    img {
+      width: 10rem;
+      height: auto;
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+    }
+  }
+
+  &__line {
+    position: absolute;
+    top: 8rem;
+    left: 0;
+    display: block;
+    width: 100%;
+    height: 0.4rem;
+    background-color: color(navydark);
+    z-index: -1;
+
+    @include max(720px) {
+      width: 0.4rem;
+      height: 100%;
+      top: 0;
+      left: 50%;
+      transform: translateX(-50%);
+    }
+
+    &::after,
+    &::before {
+      content: "";
+      display: block;
+      width: 0.4rem;
+      height: 2rem;
+      background-color: color(navydark);
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+
+      @include max(720px) {
+        display: none;
+      }
+    }
+
+    &::after {
+      left: 0;
+    }
+
+    &::before {
+      right: 0;
+    }
+  }
+
+  &__text {
+    font-size: 2rem;
+    letter-spacing: 0.3rem;
+    color: color(navydark);
+    margin: 3.2rem 0 2.3rem;
+    line-height: 1;
+
+    @include max(720px) {
+      margin: 1.4rem 0;
+    }
+  }
+
+  &__footer {
+    font-size: 1.6rem;
+    width: 100%;
+    max-width: 72rem;
+    margin: auto;
+  }
+}

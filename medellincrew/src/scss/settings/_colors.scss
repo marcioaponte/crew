@@ -1,0 +1,27 @@
+/*
+* Colors
+* Define colors in the $color map, and grab them using the function
+* i.e. background-color: color(yellow);
+*/
+
+$colors: (
+  white: #FFF,
+  black: #171717,
+  bone: #00315A0D,
+  greylight: #EFEFEF,
+  grey: #918F90,
+  orange: #F59600,
+  orangedark: #DE8C09,
+  magenta: #89003C,
+  navydark: #002544,
+  green: #25D366,
+  greendark: #178540,
+);
+
+@function color($key) {
+  @if map-has-key($colors, $key) {
+    @return map-get($colors, $key);
+  }
+
+  @warn 'That color is not defined: \'#{$key}\'';
+}

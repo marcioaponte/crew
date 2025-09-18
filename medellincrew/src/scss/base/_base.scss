@@ -1,0 +1,75 @@
+* {
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-font-smoothing: antialiased;
+  margin: 0;
+  padding: 0;
+
+  &:focus {
+    outline: color(orange) auto 0.3rem;
+    outline: -webkit-focus-ring-color auto 0.5rem;
+  }
+}
+
+html {
+  // A font-size of 62.5% will create a base font-size of 10px in most cases
+  font-size: 62.5%;
+}
+
+body {
+  color: color(navydark);
+  font-size: 1.6rem;
+  line-height: 1.75;
+  font-family: $montserrat;
+  scroll-behavior: smooth;
+  margin: 0;
+  padding: 0;
+
+  * {
+    box-sizing: border-box;
+  }
+
+  &.is-fixed {
+    overflow: hidden;
+  }
+}
+
+%c-heading {
+  font-family: $playfair;
+  font-weight: 900;
+  letter-spacing: 0;
+
+  &--l1 {
+    font-size: 5.6rem;
+    line-height: 1.14;
+
+    @include max(980px) {
+      font-size: 4.2rem;
+    }
+  }
+
+  &--l2 {
+    font-size: 5rem;
+    line-height: 1.28;
+    @include max(980px) {
+      font-size: 3.6rem;
+    }
+  }
+
+  &--l3 {
+    font-size: 3rem;
+    line-height: 1;
+
+    @include max(980px) {
+      font-size: 3rem;
+    }
+  }
+
+  &--l4 {
+    font-size: 2.4rem;
+    line-height: 1.16;
+  }
+}
+
+/* main section:last-child {
+  margin-bottom: 0;
+} */
